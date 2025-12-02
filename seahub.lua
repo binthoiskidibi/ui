@@ -16,7 +16,7 @@ local T1UIColor = {
 	["Border Color"] = Color3.fromRGB(212, 161, 255),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Logo Image"] = "rbxassetid://135300070242371",
+	["Logo Image"] = "rbxassetid://106791463965088",
 	["Search Icon Color"] = Color3.fromRGB(255, 255, 255),
 	["Search Icon Highlight Color"] = Color3.fromRGB(212, 161, 255),
 	["GUI Text Color"] = Color3.fromRGB(230, 230, 230),
@@ -526,7 +526,7 @@ function Library:CreateWindow(Setting)
 	maingui.Position = UDim2.new(0.5, 0, 0.5, 0)
 	maingui.Selectable = true
 	maingui.Size = UDim2.new(1, 30, 1, 30)
-	maingui.Image = "rbxassetid://106791463965088"
+	maingui.Image = "rbxassetid://8068653048"
 	maingui.ScaleType = Enum.ScaleType.Slice
 	maingui.SliceCenter = Rect.new(15, 15, 175, 175)
 	maingui.SliceScale = 1.300
@@ -546,7 +546,7 @@ function Library:CreateWindow(Setting)
 	MainContainer.BackgroundColor3 = getgenv().UIColor['Background Main Color']
 	MainContainer.Size = UDim2.new(1, 0, 1, 0)
 	MainContainer.BackgroundTransparency = 1
-	MainContainer.Image = "rbxassetid://106791463965088"
+	MainContainer.Image = "rbxassetid://8387197183"
 	MainContainer.ImageTransparency = 0.5
 	-- MainContainer
 	local uistr = Instance.new("UIStroke", MainContainer);
@@ -849,7 +849,7 @@ function Library:CreateWindow(Setting)
 		SearchIcon.BackgroundTransparency = 1.000
 		SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 		SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-		SearchIcon.Image = "rbxassetid://106791463965088"
+		SearchIcon.Image = "rbxassetid://8154282545"
 		SearchIcon.ImageColor3 = getgenv().UIColor["Search Icon Color"]
 
 		SearchButton.Name = "Search Button"
