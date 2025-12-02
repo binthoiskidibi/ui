@@ -377,7 +377,7 @@ local libCreateNoti = function(Setting)
 	local colorG = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">Nawy Hub</font> " .. getgenv().TitleNameNoti
+	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">Loxus Hub</font> " .. getgenv().TitleNameNoti
 	
 	TextLabelNoti.Name = "TextLabelNoti"
 	TextLabelNoti.Parent = Topnoti
@@ -526,7 +526,7 @@ function Library:CreateWindow(Setting)
 	maingui.Position = UDim2.new(0.5, 0, 0.5, 0)
 	maingui.Selectable = true
 	maingui.Size = UDim2.new(1, 30, 1, 30)
-	maingui.Image = "rbxassetid://8068653048"
+	maingui.Image = "rbxassetid://106791463965088"
 	maingui.ScaleType = Enum.ScaleType.Slice
 	maingui.SliceCenter = Rect.new(15, 15, 175, 175)
 	maingui.SliceScale = 1.300
@@ -546,7 +546,7 @@ function Library:CreateWindow(Setting)
 	MainContainer.BackgroundColor3 = getgenv().UIColor['Background Main Color']
 	MainContainer.Size = UDim2.new(1, 0, 1, 0)
 	MainContainer.BackgroundTransparency = 1
-	MainContainer.Image = "rbxassetid://8387197183"
+	MainContainer.Image = "rbxassetid://106791463965088"
 	MainContainer.ImageTransparency = 0.5
 	-- MainContainer
 	local uistr = Instance.new("UIStroke", MainContainer);
@@ -849,7 +849,7 @@ function Library:CreateWindow(Setting)
 		SearchIcon.BackgroundTransparency = 1.000
 		SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 		SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-		SearchIcon.Image = "rbxassetid://8154282545"
+		SearchIcon.Image = "rbxassetid://106791463965088"
 		SearchIcon.ImageColor3 = getgenv().UIColor["Search Icon Color"]
 
 		SearchButton.Name = "Search Button"
